@@ -1,0 +1,6 @@
+streamlit
+pandas
+fpdf
+streamlit-echarts
+gspread
+oauth2client
